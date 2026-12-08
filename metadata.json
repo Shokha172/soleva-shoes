@@ -1,0 +1,6 @@
+{
+  "name": "Aero Drift — Sneakers",
+  "description": "Interactive 12-colourway running sneaker selector with dynamic page theming, wheel stepping, parallax float, and add-to-bag physics.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
